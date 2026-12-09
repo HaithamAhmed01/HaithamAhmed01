@@ -1,39 +1,32 @@
-<h1 align="center">Hi 👋, I'm Haitham Ahmed</h1>
-<p align="center"> <img src="https://readme-typing-svg.herokuapp.com?lines=Welcome+to+my+GitHub+Profile+🧑‍💻" /> </p>
-<h3 align="center">A passionate Flutter developer from Saudi Arabia, Riyadh</h3>
+<h1 align="center">Haitham Ahmed</h1>
 
-- 🌱 I’m currently learning **Flutter**
-
-- 💬 Ask me about **Flutter**
-
-- 📫 How to reach me **haithamahmed0000@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/haitham-ahmed-a4626a19b/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/haitham-ahmed-a4626a19b/" height="30" width="40" /></a>
-<a href="https://fb.com/https://www.facebook.com/profile.php?id=100005021078597" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/profile.php?id=100005021078597" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&center=true&vCenter=true&width=520&lines=Senior+Flutter+Developer;iOS+%26+Android+apps;Building+for+the+Saudi+market" alt="Senior Flutter Developer, iOS and Android apps, building for the Saudi market" />
 </p>
 
-### Skills: 
-<div align="left" style="display: flex; flex-wrap: wrap; gap: 12px;">
-  <img src="https://skillicons.dev/icons?i=androidstudio" height="40" alt="androidstudio logo" />
-  <img src="https://cdn.simpleicons.org/xcode/147EFB" height="40" alt="xcode logo" />
-  <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="vscode logo" />
-  <img src="https://skillicons.dev/icons?i=flutter" height="40" alt="flutter logo" />
-  <img src="https://skillicons.dev/icons?i=dart" height="40" alt="dart logo" />
-  <img src="https://skillicons.dev/icons?i=firebase" height="40" alt="firebase logo" />
-  <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo" />
-  <img src="https://skillicons.dev/icons?i=postman" height="40" alt="postman logo" />
-  <img src="https://skillicons.dev/icons?i=figma" height="40" alt="figma logo" />
-  <img src="https://skillicons.dev/icons?i=xd" height="40" alt="xd logo" />
-  <img src="https://skillicons.dev/icons?i=gcp" height="40" alt="googlecloud logo" />
-</div>
+Senior Flutter developer building iOS and Android apps since 2021, mostly for the Saudi market. Based in Giza, Egypt, working remotely.
 
-<h1 align="center"></h1>
+## Apps on the stores
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=haithamahmed01&show_icons=true&locale=en&layout=compact" alt="haithamahmed01" /></p>
+| App | What it is | Links |
+| --- | --- | --- |
+| **Daar** | Real estate services app | [Google Play](https://play.google.com/store/apps/details?id=com.daarapp.customer) · [App Store](https://apps.apple.com/app/id6791325905) |
+| **Mufead** | Legal services app for clients and lawyers | [Google Play](https://play.google.com/store/apps/details?id=com.elmam.mufead) · [App Store](https://apps.apple.com/app/id6747154007) |
+| **Fitpod** | Fitness app | [Google Play](https://play.google.com/store/apps/details?id=com.elmam.fitpod) · [App Store](https://apps.apple.com/app/id6480576778) |
+| **Seyamy** | Fasting tracker | [Google Play](https://play.google.com/store/apps/details?id=com.seyamy.seyamy) · [Code](https://github.com/HaithamAhmed01/seyamy) |
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=haithamahmed01&show_icons=true&locale=en" alt="haithamahmed01" /></p>
+Most of this work lives in private client repositories. The public repos here are mainly earlier learning projects.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=haithamahmed01&" alt="haithamahmed01" /></p>
+## What I work with
+
+- Flutter and Dart
+- BLoC / Cubit, Clean Architecture
+- REST APIs, Firebase
+- Google Maps
+- Payment gateways (Moyasar, NoonPay)
+- Publishing to the App Store and Google Play
+
+## Contact
+
+- LinkedIn: [haitham-ahmed-a4626a19b](https://www.linkedin.com/in/haitham-ahmed-a4626a19b/)
+- Email: haithamahmed0000@gmail.com
