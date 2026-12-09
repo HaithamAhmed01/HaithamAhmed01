@@ -17,6 +17,19 @@ Senior Flutter developer building iOS and Android apps since 2021, mostly for th
 
 Also on the App Store: [Daar](https://apps.apple.com/app/id6791325905) · [Mufead](https://apps.apple.com/app/id6747154007) · [Fitpod](https://apps.apple.com/app/id6480576778). Source code: [Seyamy](https://github.com/HaithamAhmed01/seyamy).
 
+## Other client projects
+
+Built for clients and no longer on the stores.
+
+<p align="center">
+  <picture><source media="(max-width: 540px)" srcset="https://raw.githubusercontent.com/HaithamAhmed01/HaithamAhmed01/main/m-app-mskcare.svg" /><img src="https://raw.githubusercontent.com/HaithamAhmed01/HaithamAhmed01/main/app-mskcare.svg" alt="MskCare: appointment booking app for MskCare Clinics patients. Client project, 2023–2024." width="49%" /></picture>
+  <picture><source media="(max-width: 540px)" srcset="https://raw.githubusercontent.com/HaithamAhmed01/HaithamAhmed01/main/m-app-laundry-locker.svg" /><img src="https://raw.githubusercontent.com/HaithamAhmed01/HaithamAhmed01/main/app-laundry-locker.svg" alt="Laundry Locker: laundry orders and subscriptions, with a separate driver app. Client project, 2024–2025." width="49%" /></picture>
+</p>
+<p align="center">
+  <picture><source media="(max-width: 540px)" srcset="https://raw.githubusercontent.com/HaithamAhmed01/HaithamAhmed01/main/m-app-bareeq.svg" /><img src="https://raw.githubusercontent.com/HaithamAhmed01/HaithamAhmed01/main/app-bareeq.svg" alt="Bareeq: car wash app with monthly packages, with a separate worker app. Client project, 2022–2023." width="49%" /></picture>
+  <picture><source media="(max-width: 540px)" srcset="https://raw.githubusercontent.com/HaithamAhmed01/HaithamAhmed01/main/m-app-done-deal.svg" /><img src="https://raw.githubusercontent.com/HaithamAhmed01/HaithamAhmed01/main/app-done-deal.svg" alt="Done Deal: real estate marketing app: listings, contracts and transactions. Client project, 2022." width="49%" /></picture>
+</p>
+
 Most of this work lives in private client repositories. The public repos here are mainly earlier learning projects.
 
 ## What I work with
