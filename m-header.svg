@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190" width="360" height="190" role="img" aria-label="Haitham Ahmed, Senior Flutter Developer">
+  <style>
+    .n{font:700 27px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#f0f6fc}.t{font:400 13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#9198a1}.a{font:600 10px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#f0f6fc}
+    .c{opacity:0;animation:u 8s ease-out infinite}.c2{animation-delay:.5s}.c3{animation-delay:1s}.c4{animation-delay:1.5s}
+    @keyframes u{0%{opacity:0;transform:translateY(10px)}10%,85%{opacity:1;transform:none}95%,100%{opacity:0}}
+  </style>
+  <rect width="360" height="190" rx="12" fill="#0d1117"/>
+  <text x="20" y="84" class="n">Haitham Ahmed</text>
+  <text x="20" y="110" class="t">Senior Flutter Developer</text>
+  <text x="20" y="130" class="t">iOS &amp; Android apps for the Saudi market</text>
+  <rect x="268" y="18" width="76" height="154" rx="13" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="293" y="25" width="26" height="4" rx="2" fill="#30363d"/>
+  <g class="c c1"><rect x="277" y="40" width="58" height="25" rx="6" fill="#6c3b8d"/><text x="285" y="56" class="a">Daar</text></g><g class="c c2"><rect x="277" y="71" width="58" height="25" rx="6" fill="#008954"/><text x="285" y="87" class="a">Mufead</text></g><g class="c c3"><rect x="277" y="102" width="58" height="25" rx="6" fill="#000000" stroke="#f17000" stroke-width="1.2"/><text x="285" y="118" class="a" style="fill:#f17000">Fitpod</text></g><g class="c c4"><rect x="277" y="133" width="58" height="25" rx="6" fill="#338369"/><text x="285" y="149" class="a">Seyamy</text></g>
+</svg>
