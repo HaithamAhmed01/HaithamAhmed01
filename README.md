@@ -1,7 +1,5 @@
-<h1 align="center">Haitham Ahmed</h1>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&center=true&vCenter=true&width=520&lines=Senior+Flutter+Developer;iOS+%26+Android+apps;Building+for+the+Saudi+market" alt="Senior Flutter Developer, iOS and Android apps, building for the Saudi market" />
+  <img src="https://raw.githubusercontent.com/HaithamAhmed01/HaithamAhmed01/main/header.svg" alt="Haitham Ahmed, Senior Flutter Developer. iOS and Android apps for the Saudi market." width="100%" />
 </p>
 
 Senior Flutter developer building iOS and Android apps since 2021, mostly for the Saudi market. Based in Giza, Egypt, working remotely.
