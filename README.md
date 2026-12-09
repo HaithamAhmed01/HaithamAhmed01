@@ -27,5 +27,7 @@ Most of this work lives in private client repositories. The public repos here ar
 
 ## Contact
 
-- LinkedIn: [haitham-ahmed-a4626a19b](https://www.linkedin.com/in/haitham-ahmed-a4626a19b/)
-- Email: haithamahmed0000@gmail.com
+<p align="center">
+  <a href="https://www.linkedin.com/in/haitham-ahmed-a4626a19b/"><img src="https://raw.githubusercontent.com/HaithamAhmed01/HaithamAhmed01/main/contact-linkedin.svg" alt="LinkedIn: haitham-ahmed-a4626a19b" width="49%" /></a>
+  <a href="mailto:haithamahmed0000@gmail.com"><img src="https://raw.githubusercontent.com/HaithamAhmed01/HaithamAhmed01/main/contact-email.svg" alt="Email: haithamahmed0000@gmail.com" width="49%" /></a>
+</p>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 92" width="440" height="92" role="img" aria-label="Email: haithamahmed0000@gmail.com">
+  <defs>
+    <clipPath id="c"><rect width="440" height="92" rx="14"/></clipPath>
+    <linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <style>
+      .l{font:600 12px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#9198a1;letter-spacing:.6px}.v{font:600 16px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#f0f6fc}
+      .ar{fill:none;stroke:#79c0ff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;animation:n 2.2s ease-in-out infinite}@keyframes n{50%{transform:translateX(6px)}}
+      .sh{animation:m 7s ease-in-out 0.9s infinite}@keyframes m{0%,55%{transform:translateX(-200px)}85%,100%{transform:translateX(520px)}}
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="440" height="92" fill="#0d1117"/>
+    <rect width="5" height="92" fill="#79c0ff"/>
+    <rect class="sh" width="140" height="92" fill="url(#s)" transform="skewX(-18)"/>
+  </g>
+  <rect x=".5" y=".5" width="439" height="91" rx="14" fill="none" stroke="#30363d"/>
+  <rect x="24" y="24" width="44" height="44" rx="10" fill="#161b22" stroke="#30363d"/><g fill="none" stroke="#79c0ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="33" y="37" width="26" height="18" rx="3"/><path d="m34 39 12 9 12-9"/></g>
+  <text x="84" y="40" class="l">EMAIL</text>
+  <text x="84" y="63" class="v">haithamahmed0000@gmail.com</text>
+  <path class="ar" d="M392 46h20m-7-7 7 7-7 7"/>
+</svg>
