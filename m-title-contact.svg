@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 48" width="360" height="48" role="img" aria-label="Contact">
+  <style>.h{font:700 21px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#f0f6fc}.b{animation:g 3.2s ease-in-out infinite}@keyframes g{50%{opacity:.45}}</style>
+  <rect width="360" height="48" rx="12" fill="#0d1117"/>
+  <rect class="b" x="14" y="13" width="5" height="22" rx="2.5" fill="#4493f8"/>
+  <text x="30" y="31.500" class="h">Contact</text>
+</svg>

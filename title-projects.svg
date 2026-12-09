@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 56" width="900" height="56" role="img" aria-label="Other client projects">
+  <style>.h{font:700 24px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#f0f6fc}.b{animation:g 3.2s ease-in-out infinite}@keyframes g{50%{opacity:.45}}</style>
+  <rect width="900" height="56" rx="12" fill="#0d1117"/>
+  <rect class="b" x="18" y="16" width="5" height="24" rx="2.5" fill="#4493f8"/>
+  <text x="36" y="36.500" class="h">Other client projects</text>
+</svg>

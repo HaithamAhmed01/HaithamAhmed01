@@ -4,7 +4,9 @@
 
 Senior Flutter developer building iOS and Android apps since 2021, mostly for the Saudi market. Based in Giza, Egypt, working remotely.
 
-## Apps on the stores
+<p align="center">
+  <picture><source media="(max-width: 540px)" srcset="https://raw.githubusercontent.com/HaithamAhmed01/HaithamAhmed01/main/m-title-apps.svg" /><img src="https://raw.githubusercontent.com/HaithamAhmed01/HaithamAhmed01/main/title-apps.svg" alt="Apps on the stores" width="100%" /></picture>
+</p>
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.daarapp.customer"><picture><source media="(max-width: 540px)" srcset="https://raw.githubusercontent.com/HaithamAhmed01/HaithamAhmed01/main/m-app-daar.svg" /><img src="https://raw.githubusercontent.com/HaithamAhmed01/HaithamAhmed01/main/app-daar.svg" alt="Daar: booking app for stays in Saudi Arabia (chalets, apartments, resorts and hotels). Open on Google Play." width="49%" /></picture></a>
@@ -17,7 +19,9 @@ Senior Flutter developer building iOS and Android apps since 2021, mostly for th
 
 Also on the App Store: [Daar](https://apps.apple.com/app/id6791325905) · [Mufead](https://apps.apple.com/app/id6747154007) · [Fitpod](https://apps.apple.com/app/id6480576778). Source code: [Seyamy](https://github.com/HaithamAhmed01/seyamy).
 
-## Other client projects
+<p align="center">
+  <picture><source media="(max-width: 540px)" srcset="https://raw.githubusercontent.com/HaithamAhmed01/HaithamAhmed01/main/m-title-projects.svg" /><img src="https://raw.githubusercontent.com/HaithamAhmed01/HaithamAhmed01/main/title-projects.svg" alt="Other client projects" width="100%" /></picture>
+</p>
 
 Built for clients and no longer on the stores.
 
@@ -32,13 +36,17 @@ Built for clients and no longer on the stores.
 
 Most of this work lives in private client repositories. The public repos here are mainly earlier learning projects.
 
-## What I work with
+<p align="center">
+  <picture><source media="(max-width: 540px)" srcset="https://raw.githubusercontent.com/HaithamAhmed01/HaithamAhmed01/main/m-title-tech.svg" /><img src="https://raw.githubusercontent.com/HaithamAhmed01/HaithamAhmed01/main/title-tech.svg" alt="What I work with" width="100%" /></picture>
+</p>
 
 <p align="center">
   <picture><source media="(max-width: 540px)" srcset="https://raw.githubusercontent.com/HaithamAhmed01/HaithamAhmed01/main/m-tech.svg" /><img src="https://raw.githubusercontent.com/HaithamAhmed01/HaithamAhmed01/main/tech.svg" alt="Flutter, Dart, BLoC / Cubit, Clean Architecture, REST APIs, Firebase, Google Maps, payment gateways, publishing to the App Store and Google Play" width="100%" /></picture>
 </p>
 
-## Contact
+<p align="center">
+  <picture><source media="(max-width: 540px)" srcset="https://raw.githubusercontent.com/HaithamAhmed01/HaithamAhmed01/main/m-title-contact.svg" /><img src="https://raw.githubusercontent.com/HaithamAhmed01/HaithamAhmed01/main/title-contact.svg" alt="Contact" width="100%" /></picture>
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/haitham-ahmed-a4626a19b/"><picture><source media="(max-width: 540px)" srcset="https://raw.githubusercontent.com/HaithamAhmed01/HaithamAhmed01/main/m-contact-linkedin.svg" /><img src="https://raw.githubusercontent.com/HaithamAhmed01/HaithamAhmed01/main/contact-linkedin.svg" alt="LinkedIn: haitham-ahmed-a4626a19b" width="49%" /></picture></a>
